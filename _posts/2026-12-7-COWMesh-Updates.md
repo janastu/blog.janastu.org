@@ -121,7 +121,7 @@ We decided to set up our own DNS service so that we could use it as a checkpoint
 There is another reason for operating our own DNS service: privacy. DNS requests can reveal a great deal about a person's internet activity, including the websites and services they visit. Large corporations and ISPs may collect and analyse this information. By operating our own DNS server, we reduce these entities’ access to our users' internet activity.
 
 
-Our DNS service is publicly accessible at [dns.janastu.org](dns.janastu.org). People outside the COWMesh network can also configure their devices to use it and benefit from the additional filtering and protection it provides.
+Our DNS service is publicly accessible at [dns.janastu.org](http://dns.janastu.org). People outside the COWMesh network can also configure their devices to use it and benefit from the additional filtering and protection it provides.
 
 
 ## Building a curriculum for community-owned mesh networks
