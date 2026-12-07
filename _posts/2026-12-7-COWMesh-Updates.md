@@ -9,7 +9,7 @@ toc: false
 comments: true
 tags: [COWMesh, communuty networks, networks, internet access, community]
 ---
-# Durgadahalli COWMesh: Maintaining and securing the infrastrcture
+# Durgadahalli COWMesh: maintaining and securing the infrastructure
 
 Over this year, we have been working on several aspects of our community-owned Wi-Fi mesh (COWMesh) network that serves nearby villages around the Devarayanadurga hill in Karnataka. Here are some of the updates from this work.
 
