@@ -40,7 +40,7 @@ First, Ravemill, the building in Tumkur that hosted our ISP router, was demolish
 ![Ravemill](/assets/images/collageRavemillCropped.png)
 
 
-Picture: Left – The ravemill building. Right – An old photo of Dinesh and Shalini setting up equipment on the roof of the building.
+Picture: Left – The ravemill building. Right – An old photo of Dinesh and Shalini setting up equipment on the roof.
 
 
 ![Cables Down](/assets/images/DownRavemill.gif)
