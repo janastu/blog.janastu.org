@@ -139,10 +139,14 @@ We hope to share these learning materials with our community partners and use th
 ## Looking ahead
 
 
-Over the past year, much of our work has involved responding to the practical challenges of keeping the community-owned mesh running. These efforts are part of our larger goal of making connectivity something that communities can access, understand and increasingly manage themselves. In the Devarayanadurga area, one of our key focus areas is Thimanayakahalli, a low socioeconomic class village that faces many challenges. Our priority in this village is to increase the number of nodes, make the internet more accessible to its residents and especially the women (many of whom lack literacy), and help bring out their voices. 
+Over the past year, much of our work has involved responding to the practical challenges of keeping the community-owned mesh running. These efforts are part of our larger goal of making connectivity something that communities can access, understand and hopefully manage themselves. 
+
+In the Devarayanadurga area, one of our key focus areas currently is Thimanayakahalli, a low socioeconomic class village that faces many challenges. Our priority in this village is to increase the number of nodes, make the internet more accessible to the community and especially its women (many of whom lack literacy), and help bring out their voices. 
+
+
 COWMesh is an ongoing experiment in building locally owned and maintained network infrastructure, shaped by the needs and realities of the communities it serves.
 <br/>
 
-**Acknowledgement** <br/>This work on strengthening and extending the COWMesh infrastructure is funded by the **Association for Progressive Communications (APC)** through the project ***Voices from the Forest***. The project's aim is to develop feminist infrastructure for rural women and create space for their voices to be heard.
+**Acknowledgement** <br/>This work on securing and extending the COWMesh infrastructure is funded by the **Association for Progressive Communications (APC)** through the project ***Voices from the Forest***. The project's aim is to develop feminist infrastructure for rural women and create space for their voices to be heard.
 
 
