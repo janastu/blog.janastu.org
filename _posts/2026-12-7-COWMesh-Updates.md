@@ -84,11 +84,23 @@ We have COWMesh deployments in other parts of the country in collaboration with 
 ## Safer internet for rural communities
 
 For people in our rural communities, getting connected to the internet is important as many aspects of everyday life move online. However, due to their limited general and technology literacy, exposure to the internet also brings significant risks.
+
+
 Many malicious actors try to take advantage of vulnerable users. As rural communities begin using messaging apps such as WhatsApp and Telegram, for example, they may receive malicious links. Clicking on these links can compromise their accounts and devices, which are then used to spread malicious links to their contacts.
+
+
 There are also significant financial risks as they begin using digital financial services such as UPI and e-commerce. In multiple cases, rural people have lost money in scams, such as those involving promises of government subsidies and agricultural equipment. Rural women face additional risks, including harassment and impersonation. As an organisation facilitating the inclusion of rural communities in the internet, we feel a responsibility to safeguard our users from these risks.
+
+
 One way of keeping malicious actors away is to filter unwanted connections at the domain name system (DNS) level. DNS is essentially an internet address book. When we visit a website, our device uses DNS to translate the website's domain name into the IP address of the server hosting it. Internet service providers typically operate their own DNS servers, while smaller providers may rely on services offered by larger companies such as Google.
+
+
 We decided to set up our own DNS service so that we could use it as a checkpoint against potentially malicious websites and services. When a user's device on our mesh attempts to connect to a website or service, our DNS server checks the requested domain against multiple blocklists, which are dynamically maintained by various organisations. If a domain is on one of these lists, the DNS server blocks the connection. 
+
+
 There is another reason for operating our own DNS service: privacy. DNS requests can reveal a great deal about a person's internet activity, including the websites and services they visit. Large corporations and ISPs may collect and analyse this information. By operating our own DNS server, we reduce these entities’ access to our users' internet activity.
+
+
 Our DNS service is publicly accessible at dns.janastu.org. People outside the COWMesh network can also configure their devices to use it and benefit from the additional filtering and protection it provides.
 
 
@@ -96,8 +108,11 @@ Our DNS service is publicly accessible at dns.janastu.org. People outside the CO
 
 
 One of the goals of our work is to make communities more capable of operating and maintaining their WiFi mesh infrastructure, rather than depending on external technical teams.
-Towards this, we have also been working on putting together a simple curriculum to help people to create and maintain a Wi-Fi mesh network.
-The COWMesh guide we are putting together covers practical aspects of setting up a mesh, including guidance on choosing suitable routers, crimping Ethernet cables, and setting up solar power systems for mesh nodes. These are some of the basic skills needed to install and maintain a network, particularly in places where access to electricity and technical support may be limited.
+
+
+Towards this, we have also been working on putting together a simple curriculum to help people to create and maintain a Wi-Fi mesh network. The COWMesh guide covers practical aspects of setting up a mesh, including guidance on choosing suitable routers, crimping Ethernet cables, and setting up solar power systems for mesh nodes. These are some of the basic skills needed to install and maintain a network, particularly in places where access to electricity and technical support may be limited.
+
+
 We hope to share these learning materials with our community partners and use them in our own training programmes to help community members develop the skills to maintain their local mesh networks.
 
 
