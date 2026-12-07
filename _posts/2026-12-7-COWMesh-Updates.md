@@ -49,7 +49,7 @@ On top of this, our outdoor installations had taken a beating from the forces of
 
 Photo Collage: The elements of nature impact our equipment. Left – The winds leave a router mounted on a pole dangling DD hills. Top right – Monkeys make a mess of our equipment. Right – Squirrels chew our cables.
 
-![Monkey Business](/assets.images/monkeyBusiness.jpeg)
+![Monkey Business](/assets/images/monkeyBusiness.jpeg)
 
 Picture: Left – Our network specialist Noor attempts to reason with the monkeys. Right – A monkey works on the ethernet cable connection at DD Hills.
 
@@ -65,6 +65,9 @@ A large boulder on the hill sits directly in the path between the building at th
 After some exploration, we discovered that if we leaned forward from the Travellers Bungalow, we could just about see, with our eyes, a suitable point below (the “Gazebo”) where we could place a router in Halekote. So we mounted our router extending forward from the building, almost as if it were leaning out of the building, to establish a connection to that point. This helped us restore internet connectivity to the mesh.
 However, in wireless networking, having a clear path for light (visual line of sight) does not necessarily mean that radio waves have an equally clear path. Wireless signals require an open, oval-shaped volume of space surrounding the direct visual path. This is known as the Fresnel Zone, and it is important for this zone to be free of obstructions to maintain a good wireless connection. 
 
+
+
+![Fresnel Zone](/assets/images/aligncollage.png)
 Picture: Left – Illustration of Fresnel Zone obstruction between the Gazebo and the hilltop routers (created using AI); Right – View of the Gazebo mesh node from the hill top when leaning forward with the large rock just beside this line of sight
 Because the boulder is positioned very close to our direct line of sight, it potentially intrudes into this zone. This seems to have resulted in alignment difficulties and a drop in the internet bandwidth available on the other side of the mesh. Nevertheless, with careful alignment of the routers at both ends, we managed to get a workable connection. We are still exploring ways to improve this link and increase the bandwidth available to our mesh.
 This is one of the challenges of building and maintaining a wireless network in an area with difficult terrain and limited resources. Finding a connection and keeping it reliable requires constant experimentation, maintenance and adaptation to the landscape.
