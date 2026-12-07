@@ -143,7 +143,11 @@ Over the past year, much of our work has involved responding to the practical ch
 COWMesh is an ongoing experiment in building locally owned and maintained network infrastructure, shaped by the needs and realities of the communities it serves.
 
 
+
+
 **Acknowledgement**
+
+
 This work on strengthening and extending the COWMesh infrastructure is funded by the **Association for Progressive Communications (APC)** through the project ***Voices from the Forest***. The project's aim is to develop feminist infrastructure for rural women and create space for their voices to be heard.
 
 
