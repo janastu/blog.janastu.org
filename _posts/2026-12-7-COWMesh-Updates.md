@@ -46,7 +46,7 @@ Picture: Left – The ravemill building. Right – An old photo of Dinesh and Sh
 ![Cables Down](/assets/images/DownRavemill.gif)
 
 
-Picture: This year, our cables came down out from Ravemill
+Picture: This year, our cables came down out at Ravemill
 
 
 On top of this, our outdoor installations had taken a beating from the forces of nature. Squirrels, monkeys, strong winds and other environmental factors had damaged some of our equipment and affected the alignment of the routers. We had originally used a few LibreRouters, but their performance had degraded over time. We decided to move towards more affordable OpenWrt-based routers available in the local market, such as TP-Link's CPE 610 and CPE 710.
