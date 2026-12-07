@@ -133,7 +133,7 @@ One of the goals of our work is to make communities more capable of operating an
 Towards this, we have also been working on putting together a simple curriculum to help people to create and maintain a Wi-Fi mesh network. The COWMesh guide covers practical aspects of setting up a mesh, including guidance on choosing suitable routers, crimping Ethernet cables, and setting up solar power systems for mesh nodes. These are some of the basic skills needed to install and maintain a network, particularly in places where access to electricity and technical support may be limited.
 
 
-We hope to share these learning materials with our community partners and use them in our own training programmes to help community members develop the skills to maintain their local mesh networks.
+We hope to share these learning materials with our community partners and use them to help community members develop the skills to maintain their local mesh networks.
 
 
 ## Looking ahead
