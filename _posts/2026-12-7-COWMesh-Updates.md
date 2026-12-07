@@ -82,7 +82,7 @@ However, in wireless networking, having a clear path for light (visual line of s
 
 
 ![Fresnel Zone](/assets/images/aligncollage.png)
-Picture: Left – Illustration of Fresnel Zone obstruction between the Gazebo and the hilltop routers (created using AI); Right – View of the Gazebo mesh node from the hill top when leaning forward with the large rock just beside this line of sight
+Picture: Left – Illustration of Fresnel zone obstruction between the Gazebo and the hilltop routers (created using AI); Right – View of the Gazebo mesh node from the hill top when leaning forward, with the large rock just beside this line of sight
 
 
 Since the boulder is positioned very close to our direct line of sight, it potentially intrudes into this zone. This seems to have resulted in alignment difficulties and a drop in the internet bandwidth available on the other side of the mesh. Nevertheless, with careful alignment of the routers at both ends, we managed to get a workable connection. We are still exploring ways to improve this link and increase the bandwidth available to our mesh.
