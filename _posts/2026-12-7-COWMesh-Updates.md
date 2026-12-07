@@ -55,7 +55,7 @@ On top of this, our outdoor installations had taken a beating from the forces of
 ![Cables Down](/assets/images/elements.png)
 
 
-Photo Collage: Elements of nature wear down our equipment. Left – The winds leave a router and pole dangling at DD hills. Top right – Monkeys mess up our equipment. Right – Squirrels chew our cables.
+Photo Collage: Elements of nature wear down our equipment. Left – The winds leave a router and pole dangling at DD hills. Top right – Monkeys mess up our equipment. Bottom right – Squirrels chew our cables.
 
 ![Monkey Business](/assets/images/monkeyBusiness.jpeg)
 
