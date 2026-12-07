@@ -147,6 +147,6 @@ In the Devarayanadurga area, one of our key focus areas currently is Thimanayaka
 COWMesh is an ongoing experiment in building locally owned and maintained network infrastructure, shaped by the needs and realities of the communities it serves.
 <br/>
 
-**Acknowledgement** <br/>This work on securing and extending the COWMesh infrastructure is funded by the **Association for Progressive Communications (APC)** through the project ***Voices from the Forest***. The project's aim is to develop feminist infrastructure for rural women and create space for their voices to be heard.
+**Acknowledgement** <br/>This work on securing and extending the COWMesh infrastructure is funded by the **Association for Progressive Communications (APC)** through the project ***Voices from the Forest*** executed by Janastu. The project's aim is to develop feminist infrastructure for rural women and create space for their voices to be heard.
 
 
