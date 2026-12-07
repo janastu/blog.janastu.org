@@ -4,7 +4,7 @@ title:  "COWMesh Updates"
 excerpt: "Maintaining and securing the Durgadahalli COWMesh infrastructure"
 author: janastu
 featured: true
-image: https://blog.janastu.org/assets/images/yogaCover.jpg
+image: https://blog.janastu.org/assets/images/NewMap.png
 toc: false
 comments: true
 tags: [COWMesh, communuty networks, networks, internet access, community]
@@ -72,7 +72,7 @@ Picture: Left – Illustration of Fresnel Zone obstruction between the Gazebo an
 Because the boulder is positioned very close to our direct line of sight, it potentially intrudes into this zone. This seems to have resulted in alignment difficulties and a drop in the internet bandwidth available on the other side of the mesh. Nevertheless, with careful alignment of the routers at both ends, we managed to get a workable connection. We are still exploring ways to improve this link and increase the bandwidth available to our mesh.
 This is one of the challenges of building and maintaining a wireless network in an area with difficult terrain and limited resources. Finding a connection and keeping it reliable requires constant experimentation, maintenance and adaptation to the landscape.
 
-![NewMap](/assets/images/NewMap)
+![NewMap](/assets/images/NewMap.png)
 Picture: The current map of our mesh nodes around Durgadahalli.
 
 ### Other COWMesh Deployments
