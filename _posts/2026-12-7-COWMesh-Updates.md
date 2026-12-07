@@ -23,7 +23,7 @@ That's when we brought internet from the nearest city, Tumkur, about 20 km away,
 A few years after COVID, limited mobile coverage became available in some parts of the villages, but COWMesh remained an important way for many to access the internet. Today, although limited broadband and mobile coverage exists, many people cannot afford these connections or can afford only very small monthly data allowances. The community mesh, which is currently active in the Halekote hamlet and Thimanayakahalli village (and in Sathgatta on the other side of the hill in a separate mesh), continues to be important in making internet access available to them. Thimanayakahalli, which is home to a lower socioeconomic community, is an important focus for us, and we plan to add additional nodes here to serve this community.
 
 
-###Ravemill goes down
+### Ravemill goes down
 
 This year, we faced several challenges in maintaining the mesh infrastructure.
 First, Ravemill, the building in Tumkur that hosted our ISP router, was demolished. Subsequently, the mesh in the villages lost internet connectivity for some time. We also faced challenges with one of the sites where we had placed a mesh node that connected a key part of the network in the Halekote hamlet to the rest of the mesh
@@ -57,7 +57,7 @@ Picture: Left – Our network specialist Noor attempts to reason with the monkey
 Coincidentally, a couple of months before Ravemill was demolished, a government ISP had introduced connectivity in a few limited areas in our villages. We decided to make use of this new connection to restore internet access to the mesh.
 
 
-###Line of sight and restoring connectivity
+### Line of sight and restoring connectivity
 
 
 Our approach to establishing connectivity in this area has been to beam wireless connection to the top of Devarayanadurga hill. From there, the villages below are visible, allowing routers in the villages to connect to the hilltop router. We decided to use the new ISP connection at the Halekote hamlet. However, finding a line of sight between a mesh node in Halekote connected to the ISP and the Travellers Bungalow at the hilltop, where the router there is located, proved challenging.
@@ -80,7 +80,7 @@ Picture: The current map of our mesh nodes around Durgadahalli.
 We have COWMesh deployments in other parts of the country in collaboration with local partners, whom we continue to engage with and support. In particular, we have active installations in the remote Nigliri forests in Kotagiri (Tamil Nadu) and Northeast India. 
 
 
-## Making the internet safer for rural communities
+## Safer internet for rural communities
 
 For people in our rural communities, getting connected to the internet is important as many aspects of everyday life move online. However, due to their limited general and technology literacy, exposure to the internet also brings significant risks.
 Many malicious actors try to take advantage of vulnerable users. As rural communities begin using messaging apps such as WhatsApp and Telegram, for example, they may receive malicious links. Clicking on these links can compromise their accounts and devices, which are then used to spread malicious links to their contacts.
