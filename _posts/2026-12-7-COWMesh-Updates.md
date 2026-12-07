@@ -48,6 +48,12 @@ On top of this, our outdoor installations had taken a beating from the forces of
 
 
 Photo Collage: The elements of nature impact our equipment. Left – The winds leave a router mounted on a pole dangling DD hills. Top right – Monkeys make a mess of our equipment. Right – Squirrels chew our cables.
+
+![Monkey Business](/assets.images/monkeyBusiness.jpeg)
+
+Picture: Left – Our network specialist Noor attempts to reason with the monkeys. Right – A monkey works on the ethernet cable connection at DD Hills.
+
+
 Coincidentally, a couple of months before Ravemill was demolished, a government ISP had introduced connectivity in a few limited areas in our villages. We decided to make use of this new connection to restore internet access to the mesh.
 
 
