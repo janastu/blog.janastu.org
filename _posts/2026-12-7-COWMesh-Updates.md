@@ -4,7 +4,7 @@ title:  "COWMesh Updates"
 excerpt: "Maintaining and securing the Durgadahalli COWMesh infrastructure"
 author: janastu
 featured: true
-image: https://blog.janastu.org/assets/images/NewMap.png
+image: https://blog.janastu.org/assets/images/monkeyConnection.jpeg
 toc: false
 comments: true
 tags: [COWMesh, communuty networks, networks, internet access, community]
