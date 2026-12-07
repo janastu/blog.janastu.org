@@ -17,15 +17,23 @@ Over this year, we have been working on several aspects of our community-owned W
 
 ### Internet access for villages via COWMesh
 
-Our community mesh has been serving nearby villages at the foothills of Devarayanadurga for many years. The hilly terrain and forest in this area make it difficult to establish wireless line of sight between locations. 
+The Durgadahalli community-owned WiFi mesh has been serving nearby villages at the foothills of Devarayanadurga for many years. The hilly terrain and forest in this area make it difficult to establish wireless line of sight between locations. 
+
+
 When we first began working here, these villages had no internet connectivity. During COVID, when schools shut down physical classes and the government moved schooling online, children in these villages had no way to continue their education. While online classes may have worked for children in cities, children in remote areas without internet access were left out.
+
+
 That's when we brought internet from the nearest city, Tumkur, about 20 km away, over a wireless hop to the hilltop (using Ubiquity Powerbeam routers on both sides; the line of sight distance is over 10 km) and then down to three villages (using Ubiquity lightbeam). We also provided computers at a few locations in the villages so that children could attend online classes and continue their schooling. This connection continued to serve the villages over the following years. 
+
+
 A few years after COVID, limited mobile coverage became available in some parts of the villages, but COWMesh remained an important way for many to access the internet. Today, although limited broadband and mobile coverage exists, many people cannot afford these connections or can afford only very small monthly data allowances. The community mesh, which is currently active in the Halekote hamlet and Thimanayakahalli village (and in Sathgatta on the other side of the hill in a separate mesh), continues to be important in making internet access available to them. Thimanayakahalli, which is home to a lower socioeconomic community, is an important focus for us, and we plan to add additional nodes here to serve this community.
 
 
 ### Ravemill goes down
 
 This year, we faced several challenges in maintaining the mesh infrastructure.
+
+
 First, Ravemill, the building in Tumkur that hosted our ISP router, was demolished. Subsequently, the mesh in the villages lost internet connectivity for some time. We also faced challenges with one of the sites where we had placed a mesh node that connected a key part of the network in the Halekote hamlet to the rest of the mesh
 
 
@@ -61,18 +69,30 @@ Coincidentally, a couple of months before Ravemill was demolished, a government 
 
 
 Our approach to establishing connectivity in this area has been to beam wireless connection to the top of Devarayanadurga hill. From there, the villages below are visible, allowing routers in the villages to connect to the hilltop router. We decided to use the new ISP connection at the Halekote hamlet. However, finding a line of sight between a mesh node in Halekote connected to the ISP and the Travellers Bungalow at the hilltop, where the router there is located, proved challenging.
+
+
 A large boulder on the hill sits directly in the path between the building at the hilltop, where we had negotiated permission to install our routers, and the ISP connection point at Halekote. At other possible locations, trees and dense foliage blocked the line of sight.
+
+
 After some exploration, we discovered that if we leaned forward from the Travellers Bungalow, we could just about see, with our eyes, a suitable point below (the “Gazebo”) where we could place a router in Halekote. So we mounted our router extending forward from the building, almost as if it were leaning out of the building, to establish a connection to that point. This helped us restore internet connectivity to the mesh.
+
+
 However, in wireless networking, having a clear path for light (visual line of sight) does not necessarily mean that radio waves have an equally clear path. Wireless signals require an open, oval-shaped volume of space surrounding the direct visual path. This is known as the Fresnel Zone, and it is important for this zone to be free of obstructions to maintain a good wireless connection. 
 
 
 
 ![Fresnel Zone](/assets/images/aligncollage.png)
 Picture: Left – Illustration of Fresnel Zone obstruction between the Gazebo and the hilltop routers (created using AI); Right – View of the Gazebo mesh node from the hill top when leaning forward with the large rock just beside this line of sight
-Because the boulder is positioned very close to our direct line of sight, it potentially intrudes into this zone. This seems to have resulted in alignment difficulties and a drop in the internet bandwidth available on the other side of the mesh. Nevertheless, with careful alignment of the routers at both ends, we managed to get a workable connection. We are still exploring ways to improve this link and increase the bandwidth available to our mesh.
+
+
+Since the boulder is positioned very close to our direct line of sight, it potentially intrudes into this zone. This seems to have resulted in alignment difficulties and a drop in the internet bandwidth available on the other side of the mesh. Nevertheless, with careful alignment of the routers at both ends, we managed to get a workable connection. We are still exploring ways to improve this link and increase the bandwidth available to our mesh.
+
+
 This is one of the challenges of building and maintaining a wireless network in an area with difficult terrain and limited resources. Finding a connection and keeping it reliable requires constant experimentation, maintenance and adaptation to the landscape.
 
 ![NewMap](/assets/images/NewMap.png)
+
+
 Picture: The current map of our mesh nodes around Durgadahalli.
 
 ### Other COWMesh Deployments
