@@ -109,14 +109,14 @@ Supporting traditional crafts can be one part of addressing these challenges. By
 Ultimately, we hope to see a future in which rural communities can sustain their livelihoods while caring for the natural resources around them, and where traditional knowledge and skills continue to have a place in the world. Collectives like IHMC play a crucial role in this effort.
 
 
-**Links**
-
-India Handmade Collective: [indiahandmadecollective.com](https://indiahandmadecollective.com/)
-
-Follow IHMC on Instagram [@indiahandmadecollective](https://www.instagram.com/indiahandmadecollective)
+**Links** 
 
 
-Iruway CrafterSpace [crafts.janastu.org](https://crafts.janastu.org/)
+***India Handmade Collective***<br/> 
+Website: [indiahandmadecollective.com](https://indiahandmadecollective.com/) <br/>
+Instagram: [@indiahandmadecollective](https://www.instagram.com/indiahandmadecollective)
 
 
-Follow us on Instagram [@crafterspace](https://www.instagram.com/craftspace_/)
+***Iruway CrafterSpace***<br/> 
+Website: [crafts.janastu.org](https://crafts.janastu.org/) <br/>
+Instagram: [@crafterspace](https://www.instagram.com/craftspace_/)
