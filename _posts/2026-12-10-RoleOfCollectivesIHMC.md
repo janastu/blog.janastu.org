@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Sustaining Rural Crafts: The Role of Collectives"
-excerpt: "The importance of collectives like the India Hnadmade Collective in sustaining traditional rural skills and livelihoods"
+excerpt: "The importance of collectives like the India Handmade Collective in sustaining traditional rural skills and livelihoods"
 author: janastu
 featured: true
 image: https://blog.janastu.org/assets/images/IHMC.png
