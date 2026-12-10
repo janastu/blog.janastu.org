@@ -76,10 +76,7 @@ Picture: Our handmade fabric products
 ## The role of collectives
 
 
-This is where collectives like the India Handmade Collective (IHMC) and platforms like Ragi Kana and others play an important role. For rural craft groups, reaching wider audiences and finding markets can be difficult.
-
-
-These collectives provide us with opportunities to showcase and sell our products through exhibitions, workshops, events and its stores. This helps us reach audiences and creates opportunities for people to discover crafts, learn about the materials used and understand the stories and skills behind the products.
+This is where collectives like the India Handmade Collective (IHMC) and platforms like Ragi Kana and others play an important role. For rural craft groups, reaching wider audiences and finding markets can be difficult. These collectives provide us with opportunities to showcase and sell our products through exhibitions, workshops, events and its stores. This helps us reach audiences and creates opportunities for people to discover crafts, learn about the materials used and understand the stories and skills behind the products.
 
 
 An important part of this is helping people recognise the value of handmade products. When customers understand the time, effort and skill involved in making something, as well as the ecological and social value of the materials and processes used, they can make more informed choices about what they buy and appreciate the work and knowledge behind a product.
