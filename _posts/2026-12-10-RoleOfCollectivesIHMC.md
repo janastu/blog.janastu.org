@@ -17,7 +17,7 @@ CrafterSpace is a rural livelihood centre at the foothills of the Devarayanadurg
 
 
 
-## Crafts and its connection with nature
+## Rural crafts and its connection with nature
 
 The Devarayanadurga hills and the surrounding villages form a culturally rich and biodiverse landscape of hill ranges, forests, lakes and farms. Many of the lakes in this region have an abundance of bulrush grass, locally called Jondu, which grows naturally around their banks and in the surrounding wetlands.
 
@@ -32,7 +32,7 @@ We take great care when harvesting the grass, ensuring that we only harvest from
 
 ![Jondu Harvest](/assets/images/jonduGathering.jpeg)
 
-Picture: Women artisans harvesting bulrush grass
+Picture: Our women artisans harvesting bulrush grass
 
 
 ## Reviving traditional skills and creating livelihoods
@@ -51,7 +51,7 @@ By supporting women in developing these skills and creating products from local 
 
 
 ![CrafterSpace artisans working](/assets/images/localwomen.png)
-Picture 3: Women artisans at CrafterSpace working on their materials and crafts
+Picture: Artisans at CrafterSpace working on their materials and crafts
 
 
 ## The challenges of taking handmade crafts to market
@@ -97,7 +97,7 @@ There is also value in being part of a larger collective. It creates opportuniti
 For us at CrafterSpace, it is particularly meaningful to have a platform where the principles and values behind our work are understood and acknowledged. Our products represent the skills of local women, the use of natural materials, responsible harvesting practices and an effort to sustain local livelihoods and ecological resources. Having a platform like IHMC that recognises these values makes a difference.
 
 ![IHMC Exhibit](/assets/images/IHMC.png)
-Picture: CrafterSpace products displayed at IHMC exhibition
+Picture: CrafterSpace products displayed at an IHMC exhibition
 
 
 ## Keeping the crafts and knowledge alive
