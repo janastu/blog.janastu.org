@@ -110,6 +110,13 @@ Ultimately, we hope to see a future in which rural communities can sustain their
 
 
 **Links**
-India Handmade Collective: (https://indiahandmadecollective.com/)
-Iruway CrafterSpace [website: ](https://crafts.janastu.org/)
-Our Instagram Page: (https://www.instagram.com/craftspace_/)
+
+India Handmade Collective: [indiahandmadecollective.com](https://indiahandmadecollective.com/)
+
+Follow IHMC on Instagram [@indiahandmadecollective](https://www.instagram.com/indiahandmadecollective)
+
+
+Iruway CrafterSpace [crafts.janastu.org](https://crafts.janastu.org/)
+
+
+Follow us on Instagram [@crafterspace](https://www.instagram.com/craftspace_/)
