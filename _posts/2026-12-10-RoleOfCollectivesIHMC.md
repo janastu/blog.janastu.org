@@ -22,7 +22,7 @@ Iruway CrafterSpace is a rural livelihood centre at the foothills of the Devaray
 The Devarayanadurga hills and the surrounding villages form a culturally rich and biodiverse landscape of hill ranges, forests, lakes and farms. Many of the lakes in this region have an abundance of bulrush grass, locally called Jondu, which grows naturally around their banks and in the surrounding wetlands.
 
 
-Bulrush is often considered a useless weed and is sometimes cleared away. However, it plays an important ecological role. Several species depend on these grasses for their survival. Warblers nest and lay their eggs among the bushes, the seeds provide fodder for migratory birds, and several butterfly species depend on the foliage.
+Bulrush is often considered a useless weed and these bushes are sometimes cleared away by burning them. However, bulrush plays an important ecological role. Several species depend on these grasses for their survival. Warblers nest and lay their eggs among the bushes, the seeds provide fodder for migratory birds, and several butterfly species depend on the foliage.
 
 
 At CrafterSpace, we see an opportunity to bring together the ecological importance of bulrush and its potential as a resource for local livelihoods. By reviving traditional bulrush-based weaving crafts, we are creating an alternative use for a locally available natural material, one that can also replace some of the plastic products commonly found in the market.
