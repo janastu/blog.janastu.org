@@ -13,7 +13,7 @@ tags: [CrafterSpace, village, collectives, crafts, livelihood, IHMC, sustainabil
 # Sustaining Rural Crafts: The Role of Collectives
 
 
-CrafterSpace is a rural livelihood centre at the foothills of the Devarayanadurga hills in Karnataka established in 2017. We work with rural crafts using natural and locally available materials, such as bulrush grass, and support rural women in developing skills and creating livelihoods through craft-making. Our work also includes research into local materials and conducting training programmes to support women's livelihoods and wellbeing. We see traditional crafts as an opportunity to bring together the revival of local skills, women's livelihoods and the sustainable use of natural resources.
+Iruway CrafterSpace is a rural livelihood centre at the foothills of the Devarayanadurga hills in Karnataka. Established in 2017, we work with rural crafts using natural and locally available materials, such as bulrush grass, and support rural women in developing skills and creating livelihoods through craft-making. Our work also includes research into local materials and conducting training programmes to support women's livelihoods and wellbeing. We see traditional crafts as an opportunity to bring together the revival of local skills, women's livelihoods and the sustainable use of natural resources.
 
 
 
@@ -110,3 +110,9 @@ Supporting traditional crafts can be one part of addressing these challenges. By
 
 
 Ultimately, we hope to see a future in which rural communities can sustain their livelihoods while caring for the natural resources around them, and where traditional knowledge and skills continue to have a place in the world. Collectives like IHMC play a crucial role in this effort.
+
+
+**Links**
+India Handmade Collective: (https://indiahandmadecollective.com/)
+Iruway CrafterSpace [website: ](https://crafts.janastu.org/)
+Our Instagram Page: (https://www.instagram.com/craftspace_/)
